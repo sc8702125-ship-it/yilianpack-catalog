@@ -1,0 +1,129 @@
+{
+  "cdnBase": "https://cdn.jsdelivr.net/gh/sc8702125-ship-it/yilianpack-catalog@main/images/",
+  "sets": [
+    {
+      "sku": "YL-SET-01",
+      "title": "Amber Trapezoid Bottle & Black Teardrop Cap",
+      "note": "Reference pairing for sampling inquiry · Neck fit & inner liner confirmed before PO",
+      "badges": [
+        "Glass Bottle + Cap",
+        "54g Cap",
+        "240g Bottle"
+      ],
+      "bottleSize": "72 × 41.3 × 80.9 mm",
+      "bottleWeight": "240 g",
+      "capSize": "Ø30.8 × 42.3 mm (Base 23.5 mm)",
+      "capWeight": "54 g",
+      "neck": "Verify before PO",
+      "notes": "Amber trapezoid bottle + black teardrop cap",
+      "mainImg": "set-01-main.webp",
+      "capDimImg": "set-01-cap-dim.webp",
+      "bottleDimImg": "set-01-bottle-dim.webp"
+    },
+    {
+      "sku": "YL-SET-02",
+      "title": "Perfume Bottle & Cap Set 02 (Placeholder)",
+      "note": "Placeholder slot · Replace with the 2nd bottle + cap pairing",
+      "badges": [
+        "Placeholder"
+      ],
+      "bottleSize": "Verify before PO",
+      "bottleWeight": "Verify before PO",
+      "capSize": "Verify before PO",
+      "capWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "notes": "Placeholder · replace with real SKU specs",
+      "mainImg": "set-02-main.webp",
+      "capDimImg": "set-02-cap-dim.webp",
+      "bottleDimImg": "set-02-bottle-dim.webp"
+    },
+    {
+      "sku": "YL-SET-03",
+      "title": "Perfume Bottle & Cap Set 03 (Placeholder)",
+      "note": "Placeholder slot · Replace with the 3rd bottle + cap pairing",
+      "badges": [
+        "Placeholder"
+      ],
+      "bottleSize": "Verify before PO",
+      "bottleWeight": "Verify before PO",
+      "capSize": "Verify before PO",
+      "capWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "notes": "Placeholder · replace with real SKU specs",
+      "mainImg": "set-03-main.webp",
+      "capDimImg": "set-03-cap-dim.webp",
+      "bottleDimImg": "set-03-bottle-dim.webp"
+    },
+    {
+      "sku": "YL-SET-04",
+      "title": "Perfume Bottle & Cap Set 04 (Placeholder)",
+      "note": "Placeholder slot · Replace with the 4th bottle + cap pairing",
+      "badges": [
+        "Placeholder"
+      ],
+      "bottleSize": "Verify before PO",
+      "bottleWeight": "Verify before PO",
+      "capSize": "Verify before PO",
+      "capWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "notes": "Placeholder · replace with real SKU specs",
+      "mainImg": "set-04-main.webp",
+      "capDimImg": "set-04-cap-dim.webp",
+      "bottleDimImg": "set-04-bottle-dim.webp"
+    }
+  ],
+  "caps": [
+    {
+      "sku": "YL-ZC01",
+      "title": "Zamac Perfume Cap 01 (Placeholder)",
+      "badges": [
+        "Placeholder"
+      ],
+      "sizeWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "finish": "Verify before PO",
+      "moqLead": "Verify before PO",
+      "mainImg": "zc-01-main.webp",
+      "lineImg": "zc-01-line.webp"
+    },
+    {
+      "sku": "YL-ZC02",
+      "title": "Zamac Perfume Cap 02 (Placeholder)",
+      "badges": [
+        "Placeholder"
+      ],
+      "sizeWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "finish": "Verify before PO",
+      "moqLead": "Verify before PO",
+      "mainImg": "zc-02-main.webp",
+      "lineImg": "zc-02-line.webp"
+    },
+    {
+      "sku": "YL-ZC03",
+      "title": "Zamac Perfume Cap 03 (Placeholder)",
+      "badges": [
+        "Placeholder"
+      ],
+      "sizeWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "finish": "Verify before PO",
+      "moqLead": "Verify before PO",
+      "mainImg": "zc-03-main.webp",
+      "lineImg": "zc-03-line.webp"
+    },
+    {
+      "sku": "YL-ZC04",
+      "title": "Zamac Perfume Cap 04 (Placeholder)",
+      "badges": [
+        "Placeholder"
+      ],
+      "sizeWeight": "Verify before PO",
+      "neck": "Verify before PO",
+      "finish": "Verify before PO",
+      "moqLead": "Verify before PO",
+      "mainImg": "zc-04-main.webp",
+      "lineImg": "zc-04-line.webp"
+    }
+  ]
+}
